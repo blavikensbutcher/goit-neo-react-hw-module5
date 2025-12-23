@@ -1,0 +1,32 @@
+.list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+}
+
+.image {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.name {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.character {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
